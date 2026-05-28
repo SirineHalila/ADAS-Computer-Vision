@@ -12,4 +12,3 @@ A complete Advanced Driver Assistance System that detects vehicles, traffic sign
 
 All three models run together in one pipeline.
 
-## What's Inside This Repository
